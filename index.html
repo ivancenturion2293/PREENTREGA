@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DrumTech Store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header id="inicio">
+    <div class="overlay">
+      <h1>DrumTech Store</h1>
+      <p>Instrumentos y tecnología para músicos modernos</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#resenas">Reseñas</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- PRODUCTOS -->
+
+    <section id="productos" class="productos-section">
+      <h2>Productos Destacados</h2>
+
+      <div class="productos-container">
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?q=80&w=1200&auto=format&fit=crop" alt="Batería acústica">
+          <h3>Batería Acústica</h3>
+          <p>Sonido profesional y máxima calidad para estudio o vivo.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1200&auto=format&fit=crop" alt="Guitarra eléctrica">
+          <h3>Guitarra Eléctrica</h3>
+          <p>Diseño moderno y excelente rendimiento para músicos.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?q=80&w=1200&auto=format&fit=crop" alt="Teclado MIDI">
+          <h3>Teclado MIDI</h3>
+          <p>Ideal para producción musical y composición digital.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- RESEÑAS -->
+
+    <section id="resenas" class="resenas-section">
+      <h2>Reseñas de Clientes</h2>
+
+      <div class="resenas-grid">
+
+        <div class="resena">
+          <h3>★★★★★</h3>
+          <p>"Excelente calidad y atención. Muy recomendable."</p>
+        </div>
+
+        <div class="resena">
+          <h3>★★★★★</h3>
+          <p>"Los instrumentos llegaron en perfecto estado."</p>
+        </div>
+
+        <div class="resena">
+          <h3>★★★★★</h3>
+          <p>"Muy buena experiencia comprando online."</p>
+        </div>
+
+        <div class="resena">
+          <h3>★★★★★</h3>
+          <p>"La batería tiene un sonido increíble."</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MULTIMEDIA -->
+
+    <section class="video-section">
+      <h2>Video Destacado</h2>
+
+      <div class="video-container">
+        <iframe 
+          src="https://www.youtube.com/embed/FlsCjmMhFmw"
+          title="YouTube video player"
+          frameborder="0"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section id="contacto" class="contacto-section">
+
+      <h2>Contacto</h2>
+
+      <form action="https://formspree.io/f/TU_ID" method="POST">
+
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+
+        <input type="email" name="email" placeholder="Tu correo electrónico" required>
+
+        <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+        <button type="submit">Enviar</button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 DrumTech Store - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
